@@ -55,3 +55,5 @@ Trong lần mô phỏng 102 ms, testbench ghi nhận năm chu kỳ hoàn chỉnh
 Báo cáo định thời sau triển khai ghi nhận **WNS = 2,274 ns** và **WHS = 0,118 ns** cho các đường đã được ràng buộc.
 
 Trên bo thực tế, hệ thống tiếp nhận lệnh qua UART, cập nhật tham số điều khiển qua AXI4-Lite và điều khiển servo MG996R quay khi thay đổi giá trị nhập trên Vitis Serial Terminal.
+
+Video chạy servo: https://drive.google.com/drive/folders/1YMViQI5qMcK-UanskGR3VRqKx5Pt3nfI?usp=sharing
